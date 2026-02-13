@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#14b8a6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="white"/>
+  
+  <!-- Wave design -->
+  <path d="M 20 50 Q 30 35, 40 50 T 60 50 Q 70 65, 80 50" 
+        stroke="url(#waveGradient)" 
+        stroke-width="6" 
+        fill="none" 
+        stroke-linecap="round"/>
+  
+  <path d="M 20 60 Q 30 45, 40 60 T 60 60 Q 70 75, 80 60" 
+        stroke="url(#waveGradient)" 
+        stroke-width="5" 
+        fill="none" 
+        stroke-linecap="round"
+        opacity="0.6"/>
+  
+  <!-- Droplet -->
+  <path d="M 50 25 Q 45 30, 45 35 Q 45 40, 50 40 Q 55 40, 55 35 Q 55 30, 50 25 Z" 
+        fill="url(#waveGradient)"/>
+</svg>
